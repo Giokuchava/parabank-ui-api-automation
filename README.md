@@ -1,1 +1,0 @@
-# parabank-ui-api-automation
