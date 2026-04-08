@@ -44,7 +44,7 @@ test-output/
 screenshots/
 allure-results/
 allure-report/
-
+.allure/
 # OS Files
 .DS_Store
 Thumbs.db
